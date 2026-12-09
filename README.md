@@ -1,5 +1,5 @@
 <h2>👋 Opa, tudo bom?</h2>
-<p>Me chamo Davi Augusto, tenho 21 anos e estou no 7° período de ciência da computação. Possuo experiência em projetos utilizando Angular e React no front-end, Figma para o UX/Design, Java Spring Boot no back-end e Python para automação e manipulação de arquivos.
+<p>Me chamo Davi Augusto, tenho 22 anos e estou no 7° período de ciência da computação. Possuo experiência em projetos utilizando Angular e React no front-end, Figma para o UX/Design, Java Spring Boot no back-end e Python para automação e manipulação de arquivos.
 Atualmente atuo como dev junior fullstack na 4tech!</p>
 
 <h2>🚀 Experiência</h2>
